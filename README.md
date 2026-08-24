@@ -1,3 +1,5 @@
+
+
 # Kokoro TTS Flutter
 
 Kokoro TTS Flutter is a text-to-speech (TTS) library for Flutter, powered by ONNX Runtime and the Kokoro-TTS model. It supports multi-language synthesis and advanced phonemization using the `malsami` G2P engine.
@@ -12,7 +14,7 @@ Kokoro TTS Flutter is a text-to-speech (TTS) library for Flutter, powered by ONN
 Add to your `pubspec.yaml`:
 ```yaml
 dependencies:
-  kokoro_tts_flutter: ^0.1.0
+  kokoro_tts_flutter: ^0.2.0
 ```
 
 ## Model Files Required
